@@ -2,7 +2,7 @@
 
 **PDFCore** es una aplicación de escritorio para **comprimir archivos PDF** utilizando Ghostscript, desarrollada con una interfaz moderna inspirada en Apple, Arc Browser y Windows 11.
 
-Actualmente se encuentra en fase **Beta 0.3.5**.
+Actualmente se encuentra en fase **Beta 0.4.2**.
 
 ---
 
@@ -86,12 +86,38 @@ Cada versión incluye:
 
 ## Hoja de ruta
 
-### Beta 0.3.x
+### Beta 0.4.2
+* Integración completa de Ghostscript sin mostrar ventanas de consola.
+* Optimización para distribución como aplicación portátil para Windows.
+* Mejoras en la gestión de recursos.
+* Perfiles de (Nuevos) compresión:
+  * 🚀 Ultra
+  * 🔥 Extreme
 
+### Beta 0.3.x
+* Nueva interfaz moderna inspirada en Apple, Arc Browser y Windows 11.
+* Indicador de progreso en tiempo.
+* Compatibilidad con modo oscuro.
+* Perfiles de compresión:
+  * ⚡ Screen
+  * ⭐ Ebook
+  * 🖨 Printer
+  * 💎 Prepress
+
+### Beta 0.2.x
 * Compresión de archivos PDF.
 * Interfaz moderna.
+* Interfaz reorganizada con tarjetas (Glass Cards) y diseño más limpio.
+* Estadísticas de compresión:
+  * Tamaño original.
+  * Tamaño final.
+  * Porcentaje de reducción.
+  * Tiempo de procesamiento.
+
+### Beta 0.1.x
 * Estadísticas de compresión.
-* Compatibilidad con modo oscuro.
+* Ejecutable de PDFCore.
+* Dependencias necesarias.
 
 ### Próximas versiones
 
